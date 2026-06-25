@@ -1,14 +1,4 @@
-\## Step 2: Paste the Portfolio Template
-
-
-
-Copy the markdown block below and paste it directly into your open Notepad window. This structural framework outlines the pipeline's technical stack and macroeconomic insights for reviewers:
-
-
-
-```markdown
-
-\# CompoundPulse: Fixed-Income Real Return Pipeline
+# CompoundPulse: Fixed-Income Real Return Pipeline
 
 
 
